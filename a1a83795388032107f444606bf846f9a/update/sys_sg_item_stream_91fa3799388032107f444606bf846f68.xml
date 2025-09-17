@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_item_stream">
+    <sys_sg_item_stream action="INSERT_OR_UPDATE">
+        <data_item display_value="My First App Lonar Request">41fab7d5388032107f444606bf846f76</data_item>
+        <interleaved_field/>
+        <name>Lonar Request Item Stream</name>
+        <sys_class_name>sys_sg_item_stream</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-17 08:30:00</sys_created_on>
+        <sys_id>91fa3799388032107f444606bf846f68</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Lonar Request Item Stream</sys_name>
+        <sys_package display_value="My First App" source="x_cdltd_my_first_a">a1a83795388032107f444606bf846f9a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="My First App">a1a83795388032107f444606bf846f9a</sys_scope>
+        <sys_update_name>sys_sg_item_stream_91fa3799388032107f444606bf846f68</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-17 08:30:00</sys_updated_on>
+        <table/>
+    </sys_sg_item_stream>
+</record_update>

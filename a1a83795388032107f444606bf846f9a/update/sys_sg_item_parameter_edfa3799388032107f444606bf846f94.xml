@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_item_parameter">
+    <sys_sg_item_parameter action="INSERT_OR_UPDATE">
+        <default_value/>
+        <name>Lonar Request short_description</name>
+        <parent>29fa3799388032107f444606bf846f6e</parent>
+        <parent_table>sys_sg_write_back_action_item</parent_table>
+        <sys_class_name>sys_sg_item_parameter</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-17 08:30:00</sys_created_on>
+        <sys_id>edfa3799388032107f444606bf846f94</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Lonar Request short_description</sys_name>
+        <sys_package display_value="My First App" source="x_cdltd_my_first_a">a1a83795388032107f444606bf846f9a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="My First App">a1a83795388032107f444606bf846f9a</sys_scope>
+        <sys_update_name>sys_sg_item_parameter_edfa3799388032107f444606bf846f94</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-17 08:30:00</sys_updated_on>
+        <type>string</type>
+    </sys_sg_item_parameter>
+</record_update>
